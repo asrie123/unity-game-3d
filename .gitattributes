@@ -1,0 +1,18 @@
+# Exclude Unity asset/layout/shader files from GitHub language detection
+*.wlt linguist-detectable=false
+*.mat linguist-detectable=false
+*.shader linguist-detectable=false
+*.cginc linguist-detectable=false
+*.hlsl linguist-detectable=false
+*.shadergraph linguist-detectable=false
+*.asset linguist-detectable=false
+*.unity linguist-detectable=false
+*.prefab linguist-detectable=false
+*.meta linguist-detectable=false
+*.anim linguist-detectable=false
+*.controller linguist-detectable=false
+*.scenetemplate linguist-detectable=false
+
+# Mark built-in Unity template/package folders as vendored
+Assets/TutorialInfo/** linguist-vendored
+Assets/TextMesh?Pro/** linguist-vendored
